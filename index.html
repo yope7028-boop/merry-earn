@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b22">
+
+  <title>MERRY EARN 🎅</title>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="top">
+    <div class="brand">
+      <h2>🎄 MERRY EARN</h2>
+      <p>Your Christmas earning world</p>
+    </div>
+    <div class="avatar">🎅</div>
+  </header>
+
+  <!-- SANTA WELCOME POPUP -->
+  <div id="welcomePopup" class="popup">
+    <div class="popup-box">
+      <div class="header-actions">
+  <button class="theme-toggle" onclick="toggleTheme()" id="themeButton">
+    ☀ Light
+  </button>
+  <div class="avatar">M</div>
+      </div>
+      <h2>Ho Ho Ho!</h2>
+      <h3>Welcome to MERRY EARN!</h3>
+      <p>Your Christmas earning adventure starts here.</p>
+      <button onclick="closePopup()">Let's Earn 🎁</button>
+    </div>
+  </div>
+
+  <main id="homePage">
+
+    <!-- USER PROFILE -->
+    <section class="welcome">
+      <h2>Hello, <span id="userName">Friend</span>! 👋</h2>
+      <p>Santa has something special for you.</p>
+    </section>
+
+    <!-- BALANCE -->
+    <section class="balance-card">
+      <p>💰 TOTAL BALANCE</p>
+      <h1 id="totalBalance">₦0.00</h1>
+      <p>Keep earning with MERRY EARN!</p>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="stats">
+
+      <div class="stat-card">
+        <span>📋</span>
+        <h3 id="taskCount">0</h3>
+        <p>Tasks completed</p>
+      </div>
+
+      <div class="stat-card">
+        <span>👥</span>
+        <h3 id="referralCount">0</h3>
+        <p>Referrals</p>
+      </div>
+
+    </section>
+
+    <!-- EARNING MENU -->
+    <h3 class="section-title">🎁 Earn Rewards</h3>
+
+    <section class="menu">
+
+      <button onclick="showPage('tasks')">
+        📋 <span>Available Tasks</span> ➜
+      </button>
+
+      <button onclick="showPage('referrals')">
+        👥 <span>Refer & Earn</span> ➜
+      </button>
+
+      <button onclick="showPage('wallet')">
+        💳 <span>My Wallet</span> ➜
+      </button>
+
+      <button onclick="showPage('withdraw')">
+        💸 <span>Withdraw Money</span> ➜
+      </button>
+
+      <button onclick="showPage('history')">
+        📜 <span>Transaction History</span> ➜
+      </button>
+
+      <button onclick="showPage('support')">
+        🎧 <span>Customer Support</span> ➜
+      </button>
+
+    </section>
+
+    <!-- PAGE CONTENT -->
+    <section id="page">
+      <h3>🎄 Christmas Rewards</h3>
+      <p>Complete tasks, invite friends and earn rewards!</p>
+    </section>
+
+  </main>
+
+  <!-- BOTTOM NAVIGATION -->
+  <nav class="bottom-nav">
+
+    <button onclick="showPage('home')">
+      🏠 <small>Home</small>
+    </button>
+
+    <button onclick="showPage('tasks')">
+      📋 <small>Tasks</small>
+    </button>
+
+    <button onclick="showPage('referrals')">
+      👥 <small>Refer</small>
+    </button>
+
+    <button onclick="showPage('wallet')">
+      💰 <small>Wallet</small>
+    </button>
+
+  </nav>
+
+  <!-- NOTIFICATION AREA -->
+  <div id="notification" class="notification"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
